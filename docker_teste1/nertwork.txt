@@ -1,0 +1,5 @@
+docker network create minha-rede-bridge
+docker run -d --name alpine1 --network minha-rede-bridge alpine:latest sleep infinity
+docker run -d --name alpine2 --network minha-rede-bridge alpine:latest sleep infinity
+
+docker exec -it alpine1 ping alpine 2

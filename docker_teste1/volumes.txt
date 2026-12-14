@@ -1,0 +1,6 @@
+docker volume create meu-volume
+docker run -d -p 80:80 --name meu-nginx -v meu-volume:/app/data nginx
+docker volume ls
+docker volume rm meu-volume
+
+docker volume prune

@@ -1,0 +1,6 @@
+docker run helo-world
+docker run --name impacta-nginx -d nginx
+docker stop impacta-nginx
+docker start impacta-nginx
+docker rm impacta-nginx
+docker run -d   --name meu-nginx   -p 8080:80   nginx
